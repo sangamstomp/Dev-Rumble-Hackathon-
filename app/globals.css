@@ -6,12 +6,12 @@ html, body {
   margin: 0;
   padding: 0;
   /* overflow: hidden;  */
-  
+
 }
 
 body {
   background-color: var(--bg-main);
-  color: var(--text-primary);
+  color: var(--text-primary); 
   transition: background-color 0.3s, color 0.3s;
 }
 
